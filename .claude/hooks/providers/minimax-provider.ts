@@ -6,13 +6,13 @@
  * (global) and https://api.minimaxi.com/anthropic (China region).
  *
  * Set MINIMAX_API_KEY environment variable.
- * Set MINIMAX_MODEL to MiniMax-M3 (default) or MiniMax-M2.7.
+ * Set MINIMAX_MODEL to MiniMax-M3 (default) or MiniMax-M3.1-Flash.
  * Set MINIMAX_BASE_URL to switch region (default: https://api.minimax.io/anthropic)
  */
 
 import type { AIProvider } from './ai-provider.js';
 
-export const MINIMAX_MODELS = ['MiniMax-M3', 'MiniMax-M2.7'] as const;
+export const MINIMAX_MODELS = ['MiniMax-M3', 'MiniMax-M3.1-Flash'] as const;
 export const MINIMAX_ANTHROPIC_BASE_URLS = {
     global: 'https://api.minimax.io/anthropic',
     china: 'https://api.minimaxi.com/anthropic',
