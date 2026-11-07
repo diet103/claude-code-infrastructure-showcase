@@ -2,20 +2,26 @@
  * MiniMax AI Provider
  *
  * Uses @anthropic-ai/sdk against the MiniMax Anthropic-compatible endpoint.
- * MiniMax exposes an Anthropic-compatible API at https://api.minimax.io/anthropic
- * (global) and https://api.minimaxi.com/anthropic (China region).
+ * MiniMax exposes Anthropic-compatible endpoints at https://api.minimax.io/anthropic
+ * (global) and https://api.minimaxi.com/anthropic (China region), as well as
+ * OpenAI-compatible endpoints at https://api.minimax.io/v1 (global) and
+ * https://api.minimaxi.com/v1 (China region).
  *
  * Set MINIMAX_API_KEY environment variable.
- * Set MINIMAX_MODEL to MiniMax-M3 (default) or MiniMax-M3.1-Flash.
+ * Set MINIMAX_MODEL to MiniMax-M3.1-Flash (default) or MiniMax-M3.
  * Set MINIMAX_BASE_URL to switch region (default: https://api.minimax.io/anthropic)
  */
 
 import type { AIProvider } from './ai-provider.js';
 
-export const MINIMAX_MODELS = ['MiniMax-M3', 'MiniMax-M3.1-Flash'] as const;
+export const MINIMAX_MODELS = ['MiniMax-M3.1-Flash', 'MiniMax-M3'] as const;
 export const MINIMAX_ANTHROPIC_BASE_URLS = {
     global: 'https://api.minimax.io/anthropic',
     china: 'https://api.minimaxi.com/anthropic',
+} as const;
+export const MINIMAX_OPENAI_BASE_URLS = {
+    global: 'https://api.minimax.io/v1',
+    china: 'https://api.minimaxi.com/v1',
 } as const;
 
 const DEFAULT_BASE_URL = MINIMAX_ANTHROPIC_BASE_URLS.global;
