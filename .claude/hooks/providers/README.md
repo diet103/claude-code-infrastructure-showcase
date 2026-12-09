@@ -34,12 +34,12 @@ Hook (owns prompts)           Provider (sends/receives text)
 | Gemini | `@google/genai` | `gemini-3-flash-preview` | `GEMINI_API_KEY` | Yes (generous) |
 | OpenAI | `openai` | `gpt-4o-mini` | `OPENAI_API_KEY` | No (pay-per-use) |
 | Anthropic | `@anthropic-ai/sdk` | `claude-haiku-4-5-20251001` | `ANTHROPIC_API_KEY` | No (pay-per-use) |
-| MiniMax | `@anthropic-ai/sdk` | `MiniMax-M3.1-Flash` (default), `MiniMax-M3` | `MINIMAX_API_KEY` | No (pay-per-use) |
+| MiniMax | `@anthropic-ai/sdk` | `MiniMax-M3.1-Flash` (default), `MiniMax-M4`, `MiniMax-M3` | `MINIMAX_API_KEY` | No (pay-per-use) |
 | Ollama | HTTP fetch | `llama3.2` | None needed | Yes (runs locally) |
 
 **Cost:** These are tiny classification prompts, so per-call cost is fractions of a cent on all hosted providers. Gemini's free tier covers typical usage. Ollama is free, local, and offline - the right choice for privacy-sensitive setups.
 
-MiniMax uses its Anthropic-compatible API. Set `MINIMAX_MODEL` to `MiniMax-M3.1-Flash` or `MiniMax-M3`. The default global endpoint is `https://api.minimax.io/anthropic`; set `MINIMAX_BASE_URL=https://api.minimaxi.com/anthropic` for the China region. MiniMax also exposes OpenAI-compatible endpoints at `https://api.minimax.io/v1` (global) and `https://api.minimaxi.com/v1` (China).
+MiniMax uses its Anthropic-compatible API. Set `MINIMAX_MODEL` to `MiniMax-M3.1-Flash`, `MiniMax-M4` or `MiniMax-M3`. The default global endpoint is `https://api.minimax.io/anthropic`; set `MINIMAX_BASE_URL=https://api.minimaxi.com/anthropic` for the China region. MiniMax also exposes OpenAI-compatible endpoints at `https://api.minimax.io/v1` (global) and `https://api.minimaxi.com/v1` (China).
 
 ## Auto-Detection Priority
 

@@ -255,7 +255,7 @@ ANTHROPIC_API_KEY=your-key
 MINIMAX_API_KEY=your-key
 
 # MiniMax customization
-MINIMAX_MODEL=MiniMax-M3.1-Flash  # MiniMax-M3.1-Flash (default) or MiniMax-M3
+MINIMAX_MODEL=MiniMax-M3.1-Flash  # MiniMax-M3.1-Flash (default), MiniMax-M4 or MiniMax-M3
 MINIMAX_BASE_URL=https://api.minimax.io/anthropic  # China: https://api.minimaxi.com/anthropic
 # OpenAI-compatible: https://api.minimax.io/v1 (global), https://api.minimaxi.com/v1 (China)
 

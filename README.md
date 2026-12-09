@@ -491,7 +491,7 @@ GEMINI_API_KEY=                  # Auto-detect Gemini
 OPENAI_API_KEY=                  # Auto-detect OpenAI
 ANTHROPIC_API_KEY=               # Auto-detect Anthropic
 MINIMAX_API_KEY=                 # Auto-detect MiniMax
-MINIMAX_MODEL=MiniMax-M3.1-Flash # MiniMax-M3.1-Flash (default) or MiniMax-M3
+MINIMAX_MODEL=MiniMax-M3.1-Flash # MiniMax-M3.1-Flash (default), MiniMax-M4 or MiniMax-M3
 MINIMAX_BASE_URL=https://api.minimax.io/anthropic  # Global; China: https://api.minimaxi.com/anthropic
 # OpenAI-compatible endpoints: https://api.minimax.io/v1 (Global); https://api.minimaxi.com/v1 (China)
 OLLAMA_MODEL=llama3.2            # Default Ollama model
